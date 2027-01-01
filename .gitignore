@@ -1,0 +1,6 @@
+# só o que o site usa; as amostras ficam no computador
+*
+!.gitignore
+!index.html
+!foto-sobre.jpg
+!recorte-capa.webp

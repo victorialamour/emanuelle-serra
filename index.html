@@ -1,0 +1,502 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fff4d2">
+<meta name="robots" content="noindex">
+<title>Emanuelle Serra · Fonoaudióloga em Recife e online</title>
+<meta name="description" content="Emanuelle Serra, fonoaudióloga em Recife e online. Fala e linguagem, voz, gagueira e mastigação, para crianças e adultos. CRFa 4-16035.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;700&family=Mouse+Memoirs&family=Quicksand:wght@500&family=Fredoka:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#FBF7EC; --ink:#2A2433; --green:#1F6B4A; --tang:#F0692B; --red:#E2493B;
+    --blush:#F49AB5; --pink:#FBD9D9; --butter:#FFD05A; --sea:#A9CBE0; --blue:#3F6FC4;
+    --matcha:#BBD17C; --lilac:#E6DDF3;
+    --out:cubic-bezier(.23,1,.32,1);
+    --disp:'Mouse Memoirs','Arial Narrow',sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:80px}
+  body{font:400 17px/1.6 Figtree,system-ui,sans-serif;color:var(--ink);background:var(--cream);overflow-x:clip}
+  img,svg{display:block;max-width:100%}
+  h1,h2,h3{font-family:var(--disp);font-weight:400;line-height:.98;letter-spacing:.015em;text-wrap:balance}
+  h1{font-size:clamp(3.4rem,8.4vw,6.6rem);text-transform:uppercase}
+  h2{font-size:clamp(2.6rem,6vw,4.4rem);text-transform:uppercase;color:var(--green)}
+  h3{font-size:1.9rem}
+  .wrap{width:min(1120px,100% - 40px);margin:0 auto}
+  section{position:relative;padding:clamp(64px,9vw,112px) 0}
+  .lead{font-size:1.15rem;max-width:36em}
+  .center{text-align:center}
+  .center .lead{margin:14px auto 0}
+  a{color:inherit}
+  :focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+
+  .btn{display:inline-block;background:var(--green);color:#fff;text-decoration:none;font-weight:700;padding:15px 28px;border-radius:999px;border:2px solid var(--green);transition:transform 160ms var(--out),background-color 160ms ease}
+  .btn--ghost{background:transparent;color:var(--green)}
+  @media (hover:hover) and (pointer:fine){
+    .btn:hover{transform:translateY(-3px) rotate(-1deg);background:#174f37}
+    .btn--ghost:hover{background:#fff}
+    .card:hover{transform:translateY(-6px) rotate(-.6deg)}
+    .row button:hover [data-s]{transform:translateY(-10px) rotate(-5deg)}
+  }
+  .btn:active,.row button:active,.menu:active{transform:scale(.97)}
+
+  .top{position:sticky;top:0;z-index:20;background:var(--cream);border-bottom:2px solid #efe6d3}
+  .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:72px}
+  .logo{display:flex;align-items:center;gap:8px;font:400 1.8rem/1 var(--disp);text-decoration:none;text-transform:uppercase}
+  .logo [data-s]{width:40px}
+  .top nav{display:flex;gap:26px;align-items:center}
+  .top nav a{text-decoration:none;font-weight:500;font-size:15px}
+  .top nav a:not(.btn):hover{color:var(--tang)}
+  .top .btn{padding:9px 20px}
+  .top nav a.btn{color:#fff}
+  .menu{display:none;background:none;border:2px solid var(--ink);border-radius:999px;font:700 14px Figtree,sans-serif;padding:8px 16px;color:var(--ink)}
+  @media (max-width:860px){
+    .menu{display:block}
+    .top nav{display:none;position:absolute;left:0;right:0;top:72px;background:var(--cream);flex-direction:column;padding:20px;border-bottom:2px solid #efe6d3}
+    .top nav.open{display:flex}
+  }
+
+  [data-s] svg{width:100%;height:auto;overflow:visible}
+  .float{animation:bob 6s ease-in-out infinite}
+  .float:nth-of-type(even){animation-duration:7.5s;animation-delay:-2s}
+  @keyframes bob{50%{translate:0 -10px;rotate:2deg}}
+  .eyes{transform-box:fill-box;transform-origin:center;animation:blink 5.5s infinite}
+  @keyframes blink{0%,94%,100%{scale:1 1}97%{scale:1 .1}}
+
+
+  .hero{background:var(--lilac);padding:clamp(48px,7vw,90px) 0 clamp(90px,11vw,140px)}
+  .hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+  .hero h1 span{color:var(--tang)}
+  .hero .lead{margin:20px 0 30px}
+  .actions{display:flex;flex-wrap:wrap;gap:14px}
+  .stage{position:relative;width:min(440px,100%);margin:0 auto;aspect-ratio:1/1.08}
+  .photo{background:var(--sea);border-radius:999px 999px 24px 24px;display:flex;align-items:flex-end;justify-content:center;overflow:hidden;position:relative}
+  .photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .photo small{position:absolute;bottom:14px;background:#fff;border-radius:999px;padding:5px 14px;font-size:12px;font-weight:700;white-space:nowrap}
+  .stage .photo{position:absolute;inset:6% 12% 0}
+  .stage .photo>[data-s]{width:68%;margin-bottom:22%}
+  .stage>[data-s]{position:absolute}
+  @media (max-width:860px){ .hero .wrap,.two{grid-template-columns:1fr!important} }
+
+  .wave{position:absolute;left:0;right:0;bottom:-1px;height:46px;width:100%}
+
+
+  .signs{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px;margin-top:44px;list-style:none}
+  .signs li{background:#fff;border-radius:24px;padding:22px;display:flex;gap:16px;align-items:center;font-weight:500;line-height:1.4}
+  .signs [data-s]{width:62px;flex:none}
+  .note{margin-top:28px;font-size:15px}
+
+
+  .areas{background:var(--pink)}
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px;margin-top:48px}
+  .card{background:var(--cream);border-radius:28px;padding:30px;transition:transform 220ms var(--out)}
+  .card [data-s]{width:84px;height:84px;display:flex;align-items:center;margin-bottom:16px}
+  .card p{margin-top:10px;font-size:16px}
+
+
+  .session{background:var(--green);color:#fff}
+  .session h2{color:#FFDF85}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:48px;list-style:none;counter-reset:s}
+  .steps li{counter-increment:s;background:var(--cream);color:var(--ink);border-radius:200px 200px 24px 24px;padding:36px 20px 28px;text-align:center}
+  .steps li::before{content:counter(s);display:grid;place-items:center;width:58px;height:58px;margin:0 auto 16px;border-radius:50%;background:var(--c);font:400 2.2rem/1 var(--disp)}
+  .steps p{font-size:15px;margin-top:8px}
+  @media (max-width:900px){.steps{grid-template-columns:1fr 1fr}}
+  @media (max-width:520px){.steps{grid-template-columns:1fr}.steps li{border-radius:80px 80px 24px 24px}}
+
+  .two{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(32px,6vw,80px);align-items:center}
+  .about .photo{aspect-ratio:4/5;background:var(--butter);width:min(380px,100%);margin:0 auto}
+  .about .photo>[data-s]{width:60%;margin-bottom:28%}
+  .about p{margin-top:16px}
+  .chips{display:flex;flex-wrap:wrap;gap:10px;list-style:none;margin-top:24px}
+  .chips li{padding:8px 16px;border-radius:999px;background:var(--matcha);font-weight:700;font-size:14px}
+
+
+  .feel{background:var(--butter);text-align:center}
+  .feel h2{color:var(--ink)}
+  .row{display:flex;justify-content:center;align-items:flex-end;flex-wrap:wrap;gap:clamp(12px,3vw,34px);margin-top:44px}
+  .row button{width:clamp(70px,11vw,124px);background:none;border:0;cursor:pointer;font:700 14px Figtree,sans-serif;color:var(--ink)}
+  .row button [data-s]{margin-bottom:10px;transition:transform 220ms var(--out)}
+  .row button.on [data-s]{transform:translateY(-10px) rotate(-5deg)}
+  #fala{margin-top:28px;font:400 2rem/1.2 var(--disp);min-height:2.4em}
+
+  .faq details{background:#fff;border-radius:20px;padding:18px 24px;margin-top:14px}
+  .faq summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:16px}
+  .faq summary::after{content:"+";color:var(--tang);font-size:1.5rem;line-height:1}
+  .faq details[open] summary::after{content:"–"}
+  .faq details p{margin-top:12px}
+  .faq .wrap{max-width:780px}
+
+  .faq details[open] p{animation:surge 220ms var(--out)}
+  #fala.novo{animation:surge 260ms var(--out)}
+  @keyframes surge{from{opacity:0;transform:translateY(6px)}}
+  .stage>[data-s]{animation:chega 600ms var(--out) backwards,bob 6s ease-in-out 700ms infinite}
+  .stage>[data-s]:nth-of-type(2){animation-delay:70ms,800ms}
+  .stage>[data-s]:nth-of-type(3){animation-delay:140ms,900ms}
+  .stage>[data-s]:nth-of-type(4){animation-delay:210ms,1000ms}
+  @keyframes chega{from{opacity:0;transform:scale(.9) translateY(14px)}}
+
+
+  .areas::before,.session::before,.feel::before,.faq::before,.contact::before{content:"";position:absolute;left:0;right:0;top:-23px;height:24px;background:inherit;
+    -webkit-mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='24'%3E%3Cpath d='M0 14C40-4 40-4 80 14s40 18 80 0v10H0z'/%3E%3C/svg%3E") repeat-x 0 0/160px 24px;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='24'%3E%3Cpath d='M0 14C40-4 40-4 80 14s40 18 80 0v10H0z'/%3E%3C/svg%3E") repeat-x 0 0/160px 24px}
+
+  .pular{position:absolute;left:12px;top:-60px;z-index:30;background:#fff;padding:10px 16px;border-radius:999px;font-weight:700}
+  .pular:focus{top:12px}
+
+  h1{font-size:clamp(3rem,6.6vw,5.4rem)}
+  .onde{font-weight:700;color:var(--green);margin-bottom:14px}
+  .crfa{font-size:14px;margin-top:12px}
+  .estreito .signs{text-align:left;margin-bottom:32px}
+  .estreito .lead{margin-inline:auto}
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .card{display:flex;flex-direction:column;align-items:flex-start}
+  .mais{margin-top:auto;padding-top:18px;font-weight:700;color:var(--green);text-underline-offset:4px}
+  .formatos article{border-radius:28px;padding:32px}
+  .formatos p{margin-top:10px}
+  .pend{display:inline-block;border:2px dashed var(--tang);border-radius:8px;padding:1px 10px;font-size:14px}
+  .trio{display:flex;justify-content:center;align-items:flex-end;gap:clamp(20px,5vw,60px);margin-bottom:32px}
+  .trio span{width:clamp(64px,10vw,110px)}
+  .trio span:nth-child(2){width:clamp(100px,16vw,180px)}
+  .voz{background:var(--pink)}
+  .mascote{width:min(300px,70%);margin:0 auto}
+  .habitos{list-style:none;margin:28px 0 30px;display:grid;gap:10px}
+  .habitos li{background:var(--cream);border-radius:16px;padding:14px 18px;font-weight:500}
+  .voz::before{content:none}
+  @media (max-width:700px){.cards{grid-template-columns:1fr}}
+
+  .local{margin-top:22px;font-size:15px}
+  .contact{background:var(--sea);text-align:center;padding-bottom:clamp(120px,14vw,170px)}
+  .contact h2{color:var(--ink)}
+  .contact .actions{justify-content:center;margin-top:30px}
+  .info{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 30px;margin-top:30px;font-size:15px;list-style:none}
+  .contact>[data-s]{position:absolute;bottom:-6px}
+
+  footer{background:var(--ink);color:#fff;padding:30px 0;font-size:14px}
+  footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+
+  .deco{position:absolute;pointer-events:none;width:44px}
+  @media (max-width:700px){.deco{display:none}}
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+
+
+  .pilha{margin-top:48px}
+  .pilha article{position:sticky;top:calc(92px + var(--i)*18px);background:var(--c);border-radius:32px;padding:36px;margin-bottom:28px;min-height:250px;display:grid;grid-template-columns:150px 1fr;gap:28px;align-items:center;box-shadow:0 -6px 20px rgb(42 36 51/.08)}
+  .pilha article:last-child{margin-bottom:0}
+  .pilha h3{font-size:2.6rem}
+  .pilha p{margin-top:8px}
+  .pilha .mais{display:inline-block;padding-top:14px;color:var(--ink)}
+  @media (max-width:700px){.pilha article{grid-template-columns:1fr;gap:10px;padding:26px;min-height:330px;align-content:start}.pilha [data-s]{width:84px}}
+
+
+  .faq{background:var(--sea)}
+  .faq h2{color:var(--ink)}
+  .faq details{border-left:12px solid var(--c)}
+
+
+  .contact{background:#FFF1C9;padding-bottom:clamp(72px,9vw,112px)}
+  .turma{display:flex;justify-content:center;align-items:flex-end;gap:clamp(12px,3vw,32px);margin-bottom:28px}
+  .turma [data-s]{width:clamp(60px,11vw,116px)}
+
+
+  .top{background:#fff4d2;border-bottom:0}
+  .logo{font:600 1.35rem Fredoka,sans-serif;text-transform:none}
+  @media (max-width:860px){.top nav{background:#fff4d2}}
+  section.topo{background:#fff4d2;padding:0;overflow:hidden;display:flex;min-height:max(600px,calc(100svh - 72px))}
+  .topo-grade{flex:none;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:48px;width:min(1120px,100% - 40px);margin:0 auto}
+  .topo-texto{align-self:center;padding:32px 0 64px}
+  .frase{font:600 clamp(2.8rem,5.6vw,5.2rem)/1.12 Fredoka,sans-serif;display:flex;flex-wrap:wrap;align-content:flex-end;column-gap:.26em;min-height:2.3em;margin-bottom:28px;color:#f0688a}
+  .pal{display:inline-block;white-space:nowrap}
+  .l{display:inline-block}
+  .l.entra{animation:letra 500ms var(--out) backwards;animation-delay:calc(var(--d)*45ms)}
+  @keyframes letra{from{opacity:0;transform:translateY(.28em)}}
+  .topo h1{font:600 clamp(1.4rem,2.1vw,1.85rem)/1.3 Fredoka,sans-serif;text-transform:none;letter-spacing:0;color:var(--ink)}
+  .topo-texto>p{max-width:31em;margin-top:12px}
+  .topo-acoes{display:flex;flex-wrap:wrap;align-items:center;gap:26px;margin-top:32px}
+  .topo-acoes a:not(.btn){font-weight:700;text-underline-offset:5px}
+  .topo-texto>.topo-dados{font-size:13.5px;margin-top:34px;max-width:40em}
+  .topo-cena{position:relative;min-height:440px}
+  .topo-cena img{position:absolute;bottom:0;left:50%;translate:-50% 0;max-width:none;height:min(92%,660px);width:auto;z-index:1}
+  .topo-circulo{position:absolute;left:50%;bottom:16%;translate:-50% 0;width:min(440px,100%);aspect-ratio:1;border-radius:50%;background:#ffe08a}
+  .topo-sol{position:absolute;left:0;top:14%;width:76px;z-index:2}
+  .topo-sol svg>path:first-child{transform-box:fill-box;transform-origin:center;animation:gira 30s linear infinite}
+  @keyframes gira{to{rotate:360deg}}
+  .pausa{position:absolute;right:16px;bottom:14px;z-index:3;font:700 12px Figtree,sans-serif;color:var(--ink);background:#fff;border:0;border-radius:999px;padding:8px 14px;cursor:pointer}
+  .so-leitor{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+  .topo.parado *{animation-play-state:paused!important}
+  @media (max-width:900px){
+    .topo-grade{grid-template-columns:minmax(0,1fr);gap:0}
+    .topo-texto{padding-bottom:24px}
+    .frase{font-size:clamp(2.6rem,12vw,3.6rem)}
+    .topo-cena{min-height:420px}
+  }
+
+
+  :root{--cream:#fffaf0;--green:#2f6f55;--pink:#ffe8ee;--butter:#ffe08a;--sea:#d6ecfb;--lilac:#efe7fb;--matcha:#dcefd6;--blush:#ffb3c6;--tang:#e4607f;--disp:Fredoka,sans-serif}
+  h1,h2,h3{font-weight:600;letter-spacing:0;line-height:1.15}
+  h2{font-size:clamp(2rem,4vw,3rem);text-transform:none;color:var(--ink)}
+  h3{font-size:1.4rem}
+  .pilha h3{font-size:1.8rem}
+  .steps li::before{font:600 1.5rem Fredoka,sans-serif}
+  .session{background:#e2f3e8;color:var(--ink)}
+  .session h2{color:var(--ink)}
+  .feel{background:#fff4d2}
+  .faq{background:#e3f2fc}
+  .contact{background:#fff4d2}
+  footer{background:#3d3748}
+  .top nav a.btn{background:var(--green)}
+
+
+  #abertura .signs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+  #abertura .signs li{margin:0;text-align:left}
+  #abertura .lead{margin:32px auto 24px}
+  .pensa{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:36px}
+  .pensa div{border-radius:28px;padding:28px 30px;background:#fff4d2}
+  .pensa div:nth-child(2){background:#ffe8ee}.pensa div:nth-child(3){background:#e3f2fc}.pensa div:nth-child(4){background:#e2f3e8}
+  .pensa h3{margin-bottom:8px}
+  .topo-cena img{height:132%;bottom:auto;top:6%}
+  .topo-circulo{bottom:24%}
+  .topo-cena{overflow:hidden}
+  @media (max-width:900px){#abertura .signs,.pensa{grid-template-columns:minmax(0,1fr)}.topo-cena{min-height:480px}.topo-cena img{height:130%}}
+  .pensa h3{font-size:1.35rem}
+  .pensa-fim{max-width:36em;margin:32px auto 24px}
+
+
+  :root{--ameixa:#574d6b}
+  :is(h1,h2,h3,.logo,#nada){font-family:Quicksand,sans-serif;font-weight:500;color:var(--ameixa)}
+
+  body .btn,body .top nav a.btn{font-size:15px;font-weight:600;padding:10px 22px;min-height:44px;display:inline-flex;align-items:center;justify-content:center}
+  body .topo-acoes a:not(.btn){font-size:15px;font-weight:600}
+
+
+  #abertura .signs{grid-template-columns:repeat(2,minmax(0,1fr));max-width:820px;margin-inline:auto}
+  .pensa{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .pensa+p{margin-top:32px}
+  .pilha article{min-height:0}
+  @media (max-width:900px){#abertura .signs,.pensa{grid-template-columns:minmax(0,1fr)}}
+
+
+  .about{padding-block:clamp(72px,10vw,140px)}
+  .about .two{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(32px,6vw,80px);align-items:start}
+  .about .photo{width:100%;max-width:460px;height:auto;aspect-ratio:3/4;position:sticky;top:104px}
+  .about h2{font-size:clamp(2.4rem,4.6vw,3.6rem)}
+  .about p{font-size:1.08rem}
+  .about .lead{font-size:1.3rem}
+  .about h3{margin:28px 0 10px}
+  .comigo{list-style:none;padding:0;margin:0 0 24px;display:grid;gap:10px}
+  .comigo li{background:#fff4d2;border-radius:18px;padding:12px 18px}
+  @media (max-width:860px){.about .two{grid-template-columns:minmax(0,1fr)}.about .photo{position:relative;top:0;margin-inline:auto}}
+
+  #abertura .signs li{justify-content:center;text-align:center}
+  h3.preocupa{font-size:clamp(1.6rem,3vw,2.1rem);margin-top:56px}
+  #abertura .pensa{text-align:left;margin:24px 0 32px}
+</style>
+</head>
+<body>
+<a class="pular" href="#abertura">Pular para o conteúdo</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#inicio">Emanuelle Serra</a>
+    <button class="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav id="nav">
+      <a href="#areas">Atendimentos</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#sessao">Como funciona</a>
+      <a href="#duvidas">Dúvidas</a>
+      <a class="btn" data-wa href="#contato">Agendar</a>
+    </nav>
+  </div>
+</header>
+
+<main id="inicio">
+  <section class="topo">
+    <div class="topo-grade">
+      <div class="topo-texto">
+        <div class="frase" aria-hidden="true">mamãe, eu quero água!</div>
+        <p class="so-leitor">De "ma" até "mamãe, eu quero água!"</p>
+        <h1>Percebeu algo na fala do seu filho? Vamos entender juntos.</h1>
+        <p>Sou Emanuelle Serra, fonoaudióloga. Atendo crianças e adultos, em Recife e online.</p>
+        <div class="topo-acoes"><a class="btn" data-wa href="#contato">Agendar pelo WhatsApp</a><a href="#sessao">Como funciona</a></div>
+        <p class="topo-dados">Fala e linguagem, voz, gagueira e mastigação. CRFa 4-16035.</p>
+      </div>
+      <div class="topo-cena">
+        <span class="topo-circulo"></span>
+        <img src="recorte-capa.webp" alt="Emanuelle Serra, fonoaudióloga, de jaleco e com um otoscópio na mão">
+        <span class="topo-sol" data-s="sol"></span>
+      </div>
+    </div>
+    <button type="button" class="pausa" aria-pressed="false">Pausar animação</button>
+  </section>
+
+  <section id="abertura">
+    <div class="wrap center">
+      <h2>Isso acontece aí na sua casa?</h2>
+      <ul class="signs">
+        <li>Ele aponta ou puxa você pela mão quando poderia pedir.</li>
+        <li>Só você entende o que ele diz, e acaba traduzindo para os outros.</li>
+        <li>Ele troca sons na hora de falar, como “tasa” no lugar de “casa”.</li>
+        <li>As palavras travam e ele começa a evitar falar.</li>
+      </ul>
+      <p class="lead estreito">Um desses sinais sozinho não quer dizer que existe um problema. Mas vale conversar.</p>
+      <h3 class="preocupa">Sei que isso preocupa</h3>
+      <div class="pensa">
+        <div><h3>“Ele chora e eu não entendo o que ele quer.”</h3><p>Vejo como ele já se comunica e ensino você a responder.</p></div>
+        <div><h3>“Será que a culpa é minha?”</h3><p>Você pode contar tudo sem medo de julgamento. O foco é o que fazer a partir de agora.</p></div>
+        <div><h3>“Todo mundo diz que é só esperar.”</h3><p>Pode ser, mas só dá para saber avaliando. Depois eu explico o que encontrei.</p></div>
+      </div>
+      <p><a class="btn" data-wa href="#contato">Conversar sobre meu filho</a></p>
+    </div>
+  </section>
+
+  <section class="areas" id="areas">
+    <div class="wrap">
+      <h2 class="center">O que eu atendo</h2>
+      <div class="pilha">
+        <article style="--i:0;--c:var(--cream)"><span data-s="minhoca"></span><div><h3>Linguagem</h3><p>Quando a criança demora a falar, tem dificuldade para entender ou para formar frases.</p><a class="mais" data-wa href="#contato">Perguntar sobre isso</a></div></article>
+        <article style="--i:1;--c:var(--butter)"><span data-s="micro"></span><div><h3>Voz</h3><p>Rouquidão que não passa, voz falhando ou cansaço para falar, em crianças e adultos.</p><a class="mais" data-wa href="#contato">Perguntar sobre isso</a></div></article>
+        <article style="--i:2;--c:var(--lilac)"><span data-s="coracao"></span><div><h3>Gagueira</h3><p>Quando as palavras travam ou se repetem. Na consulta, ninguém apressa nem completa a frase.</p><a class="mais" data-wa href="#contato">Perguntar sobre isso</a></div></article>
+        <article style="--i:3;--c:var(--matcha)"><span data-s="flor"></span><div><h3>Mastigação e respiração</h3><p>Dificuldade para mastigar ou engolir, ou respirar pela boca. Na fonoaudiologia, isso se chama motricidade orofacial.</p><a class="mais" data-wa href="#contato">Perguntar sobre isso</a></div></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="about" id="sobre">
+    <div class="wrap two">
+      <div class="photo" data-foto="foto-sobre.jpg"><span data-s="coracao"></span></div>
+      <div>
+        <h2>Prazer, sou a Emanuelle.</h2>
+        <p class="lead">Trabalho com a fala porque é com ela que a criança pede o que quer, conta o que sentiu e faz amigos.</p>
+        <p>Em Manaus, participei de uma ação com crianças no Hospital de Aeronáutica, com violão, roda e música. Levo isso para o consultório: antes de começar os exercícios, quero que a criança se sinta à vontade comigo.</p>
+        <p>Hoje atendo em Recife e online. Primeiro converso com a família. Depois avalio a criança e explico o que vi, em palavras simples, para você entender o que está acontecendo e o que fazer.</p>
+        <p><b>Emanuelle Serra, fonoaudióloga, CRFa 4-16035</b></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="session" id="sessao">
+    <span class="deco" data-s="brilhoAmarelo" style="right:6%;top:12%"></span>
+    <div class="wrap">
+      <h2 class="center">Como funciona</h2>
+      <ol class="steps">
+        <li style="--c:var(--blush)"><h3>Primeiro contato</h3><p>Você me chama no WhatsApp e conta o que anda notando.</p></li>
+        <li style="--c:var(--butter)"><h3>Avaliação</h3><p>Converso com você, observo a criança e tiro suas dúvidas.</p></li>
+        <li style="--c:var(--sea)"><h3>Plano</h3><p>Explico o que vamos trabalhar e como ajudar em casa.</p></li>
+        <li style="--c:var(--matcha)"><h3>Sessões</h3><p>Acompanhamos o que melhorou e ajustamos o plano.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="formatos">
+    <div class="wrap">
+      <h2 class="center">Onde eu atendo</h2>
+      <div class="cards formatos">
+        <article style="background:var(--lilac)"><h3>Presencial</h3><p>Na RECIMED: Av. República do Líbano, 251, torre B, sala 803, Pina, Recife (PE), CEP 51110-160.</p><p><a class="mais" href="https://www.google.com/maps/search/?api=1&query=Avenida+Rep%C3%BAblica+do+L%C3%ADbano%2C+251%2C+Pina%2C+Recife" target="_blank" rel="noopener">Ver no mapa</a></p></article>
+        <article style="background:var(--sea)"><h3>Online</h3><p>Por vídeo, com horário marcado. Você precisa de internet estável e um lugar tranquilo.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq" id="duvidas">
+    <div class="wrap">
+      <h2 class="center">Dúvidas comuns</h2>
+      <details style="--c:var(--blush)"><summary>Preciso de encaminhamento médico?</summary><p>Não. Pode marcar a avaliação direto. Se for importante ouvir outro profissional, eu oriento você.</p></details>
+      <details style="--c:var(--matcha)"><summary>E se meu filho não quiser falar na primeira vez?</summary><p>Tudo bem, isso acontece. Ele não precisa mostrar nada de imediato. Primeiro vem a confiança, e o que você me conta de casa também ajuda muito.</p></details>
+      <details style="--c:var(--blush)"><summary>Aceita convênio?</summary><p>A RECIMED, onde atendo, trabalha com planos de saúde. Antes de marcar, confirme pelo WhatsApp se o seu é aceito para fonoaudiologia.</p></details>
+    </div>
+  </section>
+
+  <section class="contact" id="contato">
+    <div class="wrap">
+      <div class="turma"><span data-s="sol" class="float"></span><span data-s="flor" class="float"></span><span data-s="coracao" class="float"></span><span data-s="estrela" class="float"></span></div>
+      <h2>Vamos conversar sobre o seu filho?</h2>
+      <p class="lead" style="margin:16px auto 0">Mande uma mensagem e conte o que está acontecendo.</p>
+      <div class="actions"><a class="btn" data-wa href="#contato">Falar com Emanuelle</a></div>
+      <p class="local">WhatsApp da RECIMED: (81) 3033-2200</p>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap"><span>Emanuelle Serra | Fonoaudióloga | CRFa 4-16035</span><span>Recife e online · <a href="https://www.instagram.com/fgaemanuelleserra/" target="_blank" rel="noopener">@fgaemanuelleserra</a> · <span data-zap>WhatsApp (81) 3033-2200</span></span></div></footer>
+
+<script>
+
+const WHATSAPP = '558130332200';
+
+
+
+const eyes = (x,y,d=16) => `<g class="eyes" fill="#2A2433"><circle cx="${x-d}" cy="${y}" r="4.5"/><circle cx="${x+d}" cy="${y}" r="4.5"/></g>`;
+const big = (x,y) => `<g class="eyes"><circle cx="${x-12}" cy="${y}" r="12" fill="#fff"/><circle cx="${x+12}" cy="${y}" r="12" fill="#fff"/><circle cx="${x-9}" cy="${y+2}" r="6" fill="#2A2433"/><circle cx="${x+15}" cy="${y+2}" r="6" fill="#2A2433"/></g>`;
+const line = d => `<path d="${d}" fill="none" stroke="#2A2433" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>`;
+const fill = (c,d) => `<path fill="${c}" d="${d}"/>`;
+const rays = (c,n,R,r) => fill(c,'M'+Array.from({length:n*2},(_,i)=>{const a=Math.PI*i/n, k=i%2?r:R+(i%4?0:5);return (60+k*Math.cos(a)).toFixed(1)+' '+(60+k*Math.sin(a)).toFixed(1)}).join('L')+'Z');
+const S = {
+  sol: rays('#FFD05A',14,56,34)+big(60,54)+line('M50 74q10 9 20 0'),
+  micro: '<path d="M26 56c0 46 68 46 68 0" fill="none" stroke="#2A2433" stroke-width="7" stroke-linecap="round"/><path d="M60 91v20M40 113h40" stroke="#2A2433" stroke-width="7" stroke-linecap="round"/><rect x="36" y="6" width="48" height="76" rx="24" fill="#F0692B"/>'+eyes(60,36,10)+line('M50 50q10 10 20 0')+'<path d="M44 66h32" stroke="#FBF7EC" stroke-width="3.5" stroke-linecap="round"/>',
+  solLaranja: rays('#F0692B',14,56,34)+big(60,54)+line('M50 74q10 9 20 0'),
+  estrela: rays('#F0692B',8,58,26)+eyes(60,56,11)+line('M53 70q7 6 14 0'),
+  lua: fill('#BFA6E0','M78 6C40 8 14 34 14 64s26 52 60 50c14-1 24-6 32-14-36 4-56-14-56-38 0-22 10-42 28-56z')+line('M24 56q5 5 10 0M42 56q5 5 10 0')+line('M32 74q6 4 12 0'),
+  coracao: fill('#E2493B','M60 110C34 90 6 66 8 40 10 18 32 8 48 18c7 4 10 10 12 16 3-9 10-20 25-22 18-2 30 13 27 33-4 26-30 46-52 65z')+line('M36 50q6-7 12 0M72 50q6-7 12 0')+line('M48 66q12 12 24 0'),
+  minhoca: fill('#BBD17C','M10 108V60c0-34 46-34 46 0v14c0 8 8 8 8 0V42c0-48 50-48 50-6 0 16-22 12-22 26v30c0 30-48 30-48 0V62c0-7-9-7-9 0v46c0 12-25 12-25 0z')+big(90,32),
+  flor: '<path d="M60 70v48" stroke="#1F6B4A" stroke-width="9" stroke-linecap="round"/>'+fill('#1F6B4A','M60 108C38 110 28 98 26 88c20-2 32 6 34 20zM60 100c2-16 16-22 34-20-2 14-14 22-34 20z')+[0,72,144,216,288].map(a=>`<ellipse cx="60" cy="22" rx="19" ry="25" fill="#F49AB5" transform="rotate(${a} 60 46)"/>`).join('')+'<circle cx="60" cy="46" r="23" fill="#FFD05A"/>'+eyes(60,42,9)+line('M52 52q8 8 16 0'),
+  brilhoAzul: rays('#3F6FC4',4,56,11),
+  brilhoAmarelo: rays('#FFD05A',6,56,14),
+  molaRosa: '<path d="M6 70c20-60 34-40 24-14S56 14 70 34 56 84 84 50s22-10 30 6" fill="none" stroke="#F49AB5" stroke-width="9" stroke-linecap="round"/>'
+};
+document.querySelectorAll('[data-s]').forEach(el => el.innerHTML = `<svg viewBox="0 0 120 120" aria-hidden="true">${S[el.dataset.s]}</svg>`);
+
+if (WHATSAPP) document.querySelectorAll('[data-wa]').forEach(a => {
+  a.href = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent('Oi, Emanuelle! Vim pelo seu site e gostaria de saber sobre a avaliação.')}`;
+  a.target = '_blank'; a.rel = 'noopener';
+});
+
+document.querySelectorAll('[data-foto]').forEach(box => {
+  const img = new Image();
+  img.alt = 'Emanuelle Serra, fonoaudióloga';
+  img.onload = () => box.replaceChildren(img);
+  img.src = box.dataset.foto;
+});
+
+const menu = document.querySelector('.menu'), nav = document.getElementById('nav');
+const setMenu = o => { nav.classList.toggle('open', o); menu.setAttribute('aria-expanded', o); };
+menu.onclick = () => setMenu(!nav.classList.contains('open'));
+nav.addEventListener('click', e => e.target.tagName === 'A' && setMenu(false));
+
+addEventListener('keydown', e => { if (e.key === 'Escape' && nav.classList.contains('open')) { setMenu(false); menu.focus(); } });
+
+if (WHATSAPP) document.querySelector('[data-zap]').innerHTML = `<a href="https://wa.me/${WHATSAPP}" target="_blank" rel="noopener">WhatsApp (81) 3033-2200</a>`;
+
+(() => {
+  const FASES = ['ma', 'mamãe', 'mamãe, água', 'mamãe, quero água', 'mamãe, eu quero água!'];
+  const CORES = ['#ff8fab','#ffab76','#7fcf9a','#6fc3df','#8fa8f0','#c194e6'];
+  const topo = document.querySelector('.topo'), frase = topo.querySelector('.frase'), pausa = topo.querySelector('.pausa');
+  const calmo = matchMedia('(prefers-reduced-motion:reduce)').matches;
+  let p = calmo ? 4 : 0, espera = 0, visto = true;
+  const mostra = () => {
+    const antes = p ? FASES[p - 1].replace(/[,!]/g, '').split(' ') : [];
+    let i = 0, novas = 0;
+    frase.replaceChildren(...FASES[p].split(' ').flatMap(palavra => {
+      const nova = !antes.includes(palavra.replace(/[,!]/g, ''));
+      const pal = document.createElement('span'); pal.className = 'pal';
+      pal.append(...[...palavra].map(c => {
+        const l = document.createElement('span'); l.textContent = c; l.className = 'l' + (nova && !calmo ? ' entra' : '');
+        l.style.color = CORES[i++ % CORES.length]; l.style.setProperty('--d', nova ? novas++ : 0); return l;
+      }));
+      return [pal, ' '];
+    }));
+  };
+  mostra();
+  if (calmo) { pausa.hidden = true; return; }
+  new IntersectionObserver(es => visto = es[0].isIntersecting).observe(topo);
+  pausa.onclick = () => { const parado = topo.classList.toggle('parado'); pausa.textContent = parado ? 'Continuar animação' : 'Pausar animação'; pausa.setAttribute('aria-pressed', parado); };
+  setInterval(() => {
+    if (!visto || topo.classList.contains('parado')) return;
+    if (p === 4 && ++espera < 3) return;
+    p = (p + 1) % 5; espera = 0; mostra();
+  }, 1500);
+})();
+</script>
+</body>
+</html>
